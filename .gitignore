@@ -1,0 +1,5 @@
+.build/
+.swiftpm/
+NativeBridge/target/
+Binaries/*.zip
+.DS_Store
